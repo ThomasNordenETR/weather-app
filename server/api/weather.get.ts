@@ -5,7 +5,8 @@ const CITIES = {
   'gothenburg': { lat: 57.7089, lon: 11.9746, name: 'Gothenburg, Sweden' },
   'huddinge': { lat: 59.2348, lon: 17.9826, name: 'Huddinge, Sweden' },
   'vasteras': { lat: 59.6162, lon: 16.5528, name: 'Västerås, Sweden' },
-  'hamilton': { lat: -37.7870, lon: 175.2793, name: 'Hamilton, New Zealand' }
+  'hamilton': { lat: -37.7870, lon: 175.2793, name: 'Hamilton, New Zealand' },
+  'holmsund': { lat: 63.7060, lon: 20.3650, name: 'Holmsund, Sweden' }
 } as const
 
 type CityKey = keyof typeof CITIES

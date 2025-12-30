@@ -21,7 +21,8 @@ const cityOptions = [
   { label: 'Gothenburg, Sweden', value: 'gothenburg' },
   { label: 'Huddinge, Sweden', value: 'huddinge' },
   { label: 'Västerås, Sweden', value: 'vasteras' },
-  { label: 'Hamilton, New Zealand', value: 'hamilton' }
+  { label: 'Hamilton, New Zealand', value: 'hamilton' },
+  { label: 'Holmsund, Sweden', value: 'holmsund' }
 ]
 
 async function loadWeather() {
